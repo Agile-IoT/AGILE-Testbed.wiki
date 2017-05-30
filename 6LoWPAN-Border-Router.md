@@ -47,7 +47,7 @@ The firmware is located in **$RIOTBASE/examples/default/bin/iolab-a8-m3/default.
 7. Your experiment is ready but in case of a problem, you may have to reboot
    one the M3 nodes of IoT-LAB:
 <pre>
-   open-a8-cli flash-m3
+   open-a8-cli reset-m3
 </pre>
 8. From the terminal on the border router (running on the SAMR21 board attached to the AGILE Gateway),
    you should see the nodes in the RIOT shell by typing the `routers` command.
