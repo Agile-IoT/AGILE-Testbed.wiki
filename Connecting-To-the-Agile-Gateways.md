@@ -1,4 +1,4 @@
-## Configure your SSH access to the gateways
+## Configure your SSH access to the AGILE Gateways on the IoT-Lab Testbed
 
 The AGILE Gateways are not directly accessible from the web but via a SSH proxy
 `Agile server VM` (hosted on `fit-demo.saclay.inria.fr`):
