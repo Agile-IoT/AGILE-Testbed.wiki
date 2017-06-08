@@ -1,6 +1,6 @@
 ## Configure your SSH access to the gateways
 
-The RAGILE Gateways are not directly accessible from the web but via a SSH proxy
+The AGILE Gateways are not directly accessible from the web but via a SSH proxy
 `Agile server VM` (hosted on `fit-demo.saclay.inria.fr`):
 ```
 Your computer --<SSH>--> Agile server VM --<SSH>--> agile-pi-2/agile-pi-3
